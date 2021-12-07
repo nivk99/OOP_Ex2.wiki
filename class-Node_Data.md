@@ -1,4 +1,4 @@
-# This class represents the set of operations applicable on node (vertex) in a (directional) weighted graph.
+**This class represents the set of operations applicable on node (vertex) in a (directional) weighted graph.**
 
 ### int getKey()
 A method that returns the key (ID) associated with this node. Time O (1)
