@@ -1,0 +1,16 @@
+Welcome to the OOP_Ex2 wiki!
+
+ **On the right side you can select for each class. And there you can see a full explanation for each of them.**
+
+In this project we test different algorithms for a graph with direction and weight.
+In addition, you can see a drawing of the graph and perform actions on it.
+The main algorithm is that of Dijkstra
+### Dijkstra Animation
+Dijkstra's algorithm is an algorithm for finding the shortest paths between nodes in a graph, which may represent, for example, road networks.
+ It was conceived by computer scientist Edsger W. Dijkstra in 1956 and published three years later.[Learn more](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)
+
+![](https://upload.wikimedia.org/wikipedia/commons/5/57/Dijkstra_Animation.gif)
+
+**Pseudocode:**
+
+![](https://www.cs.mcgill.ca/~cs203/lectures/lecture16/img015.GIF)
