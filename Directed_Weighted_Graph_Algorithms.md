@@ -19,3 +19,5 @@ scsafdsfsdsf
 ### boolean save(String file)
 
 ### boolean load(String file)
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Euclid_flowchart.svg/440px-Euclid_flowchart.svg.png)
