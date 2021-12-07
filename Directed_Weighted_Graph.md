@@ -18,23 +18,49 @@ return the node_data by the node_id, null if none.Time O (1)
 
 
 ### EdgeData getEdge(int src, int dest)
+ This method returns the data of the edge (src,dest), null if none.
 
+The method checks if it exists. If it does not exist it just returns null.Time O (1)
 
 
 ### void addNode(NodeData n)
+ This method adds a new node to the graph with the given node_data.
 
+n - the new node  
 
+The method checks if such a vertex does not exist. If it exists it just adds nothin.Time O (1)
 
 ### void connect(int src, int dest, double w)
+This method  Connects an edge with weight w between node src to node dest.
 
+ src - the source of the edge.
+
+ dest - the destination of the edge.
+
+ w - positive weight representing the cost (aka time, price, etc) between src-->dest.
+
+A method that examines all the options for adding an edge.Time O (1)
 
 
 ### Iterator<NodeData> nodeIter()
+This method returns an Iterator for the collection representing all the nodes in the graph.
+
+if the graph was changed since the iterator was constructed - a RuntimeException be thrown.
+
+return Iterator<node_data>
+
+This method implements the Iterator interface with tests of whether the graph has changed since the Iterator.Time O (the number of nodes)
 
 
 
 ### Iterator<EdgeData> edgeIter()
+This method returns an Iterator for all the edges in this graph.
 
+if any of the edges going out of this node were changed since the iterator was constructed - a RuntimeException  be thrown.
+
+return Iterator <EdgeData>
+
+This method implements the Iterator interface with tests of whether the graph has changed since the Iterator.Time O (the number of edge)
 
 
 ### Iterator<EdgeData> edgeIter(int node_id)
