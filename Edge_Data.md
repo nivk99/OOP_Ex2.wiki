@@ -16,11 +16,11 @@ This method returns he remark (meta data) associated with this edge . Time O(1)
 This method allows changing the remark (meta data) associated with this edge. Time O(1)
 
 ### int getTag()
-The method returns the tag. Assistant to the algorithm
+The method returns the tag. Assistant to the algorithm. Time O(1)
 
 ### void setTag(int t)
 This method allows setting the "tag" value for temporal marking an edge 
-t - the new value of the tag
+t - the new value of the tag. Time O(1)
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/5-simplex_graph.svg/1200px-5-simplex_graph.svg.png)
 
