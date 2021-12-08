@@ -28,7 +28,7 @@ C. 100,000 vertices and 2,000,000 edge
 D. 1,000,000 vertices and 20,000,000 edge
 
 
-
+![](https://github.com/nivk99/OOP_Ex2/blob/main/Results/end_page-0001.jpg)
 
 
 **A. 1000 vertices and 20,000 edge:**
