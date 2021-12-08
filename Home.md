@@ -14,3 +14,37 @@ Dijkstra's algorithm is an algorithm for finding the shortest paths between node
 **Pseudocode:**
 
 ![](https://www.cs.mcgill.ca/~cs203/lectures/lecture16/img015.GIF)
+
+
+### The results of times
+The table describes times on graphs of:
+
+A. 1000 vertices and 20,000 edge
+
+B. 10,000 vertices and 200,000 edge
+
+C. 100,000 vertices and 2,000,000 edge
+
+D. 1,000,000 vertices and 20,000,000 edge
+
+
+
+
+**A. 1000 vertices and 20,000 edge:**
+
+
+**B. 10,000 vertices and 200,000 edge:**
+
+
+**C. 100,000 vertices and 2,000,000 edge**
+
+
+**D. 1,000,000 vertices and 20,000,000 edge**
+
+
+
+
+
+
+
+
