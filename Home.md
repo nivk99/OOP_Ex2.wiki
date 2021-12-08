@@ -30,16 +30,26 @@ D. 1,000,000 vertices and 20,000,000 edge
 
 
 
+
 **A. 1000 vertices and 20,000 edge:**
+
+![](https://github.com/nivk99/OOP_Ex2/blob/main/Results/1000.png)
+
 
 
 **B. 10,000 vertices and 200,000 edge:**
 
+![](https://github.com/nivk99/OOP_Ex2/blob/main/Results/10000.png)
+
 
 **C. 100,000 vertices and 2,000,000 edge**
 
+![](https://github.com/nivk99/OOP_Ex2/blob/main/Results/100000.png)
+
 
 **D. 1,000,000 vertices and 20,000,000 edge**
+
+![](https://github.com/nivk99/OOP_Ex2/blob/main/Results/1000000.png)
 
 
 
