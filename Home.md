@@ -53,6 +53,13 @@ D. 1,000,000 vertices and 20,000,000 edge
 
 
 
+## Diagram class
+
+![](https://github.com/nivk99/OOP_Ex2/blob/main/Diagram%20class/Diagram%20class.png)
+
+
+
+
 
 
 
