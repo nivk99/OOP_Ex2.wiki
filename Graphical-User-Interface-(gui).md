@@ -127,3 +127,8 @@ B) explanation - Opens a window to explain the drawing
 
 
 
+
+
+## Diagram class
+
+![](https://github.com/nivk99/OOP_Ex2/blob/main/Diagram%20class/Package%20gui.png)
