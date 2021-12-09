@@ -47,7 +47,7 @@ B) Save - Opens a menu and you need to select the location to save the file.
 
 Then you need to type the file name (without the word .json) and click save.
 
-![]()
+![](https://github.com/nivk99/OOP_Ex2/blob/main/Photos%20of%20gui/88.png)
 
 C) Exit - to exit
 
